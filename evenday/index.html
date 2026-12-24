@@ -8,23 +8,24 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700;900&family=Nanum+Pen+Script&family=DotGothic16&display=swap">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <div class="wrap">
-<header class="top"><a class="logo" href="index.html">even<span>DAY</span></a><nav class="main"><a href="index.html#features">기능</a><a href="support.html">도움말</a><a href="support.html#contact">문의</a><a href="en/index.html" lang="en">English</a></nav></header>
+<header class="top"><a class="logo" href="index.html"><img src="assets/icon.png" alt="" width="36" height="36">even<b>DAY</b></a><nav class="main"><a href="index.html#features">기능</a><a href="support.html">도움말</a><a href="support.html#contact">문의</a><a href="en/index.html" lang="en">English</a></nav></header>
 <main>
 <section class="hero">
 <div class="text"><h1 class="serif">오늘은 다이어리,<br>내일은 밤하늘.</h1><p class="lead">일정이 칸에 그대로 보이는 한 달 달력. 테마를 바꾸면 달력과 위젯까지 통째로 바뀌어요.</p><span class="btn soon">곧 App Store에 나와요</span><p class="note">iPhone · iPad · Mac · 가입도 광고도 없어요</p></div>
-<div class="cal" id="cal" aria-hidden="true"></div>
+<div class="phone"><img id="shot" src="assets/shots/ko/diary.jpg" alt="다이어리 테마의 evenDAY 달력 화면" width="644" height="1400" data-base="assets/shots/ko/" data-alt="{theme} 테마의 evenDAY 달력 화면"></div>
 </section>
-<section class="pick"><p>테마를 눌러 보세요</p><div class="tiles" id="tiles"></div><noscript><p>테마를 눌러 달력을 바꿔 보는 그림은 자바스크립트를 켜야 보여요.</p></noscript></section>
-<section class="features" id="features"><div class="card"><h2>한 줄로 넣는 일정</h2><p>“내일 3시 치과”라고 쓰면 날짜와 시간을 알아서 읽어요. 자주 쓰는 일정은 템플릿으로 한 번에.</p><div class="demo-input"><mark>내일 3시</mark> 치과</div></div><div class="card"><h2>글꼴과 일정 모양</h2><p>손글씨부터 도트 글꼴까지. 형광펜·테두리·빗금 같은 일정 모양과 스티커도 골라요.</p><div class="pen"><mark>평창 스키 여행</mark></div></div><div class="card"><h2>위젯도 같은 모양</h2><p>달력·목록·D-day·할 일 위젯 8가지. 앱에서 고른 테마와 글꼴을 그대로 따라가요.</p><div class="widgets"><div class="sq">12월 · 목<b>24</b></div><div class="wide">D-1 치과<br>D-4 아빠 생신</div></div></div></section>
+<section class="pick"><p>테마를 눌러 보세요</p><div class="tiles" id="tiles"><button type="button" class="tile" data-theme="paper" data-name="기본" aria-pressed="false"><img src="assets/shots/ko/paper-thumb.jpg" alt="" width="360" height="234" loading="lazy"><span>기본</span></button><button type="button" class="tile" data-theme="diary" data-name="다이어리" aria-pressed="true"><img src="assets/shots/ko/diary-thumb.jpg" alt="" width="360" height="234" loading="lazy"><span>다이어리</span></button><button type="button" class="tile" data-theme="newspaper" data-name="종이 신문" aria-pressed="false"><img src="assets/shots/ko/newspaper-thumb.jpg" alt="" width="360" height="234" loading="lazy"><span>종이 신문</span></button><button type="button" class="tile" data-theme="night" data-name="밤하늘" aria-pressed="false"><img src="assets/shots/ko/night-thumb.jpg" alt="" width="360" height="234" loading="lazy"><span>밤하늘</span></button><button type="button" class="tile" data-theme="retro" data-name="레트로 OS" aria-pressed="false"><img src="assets/shots/ko/retro-thumb.jpg" alt="" width="360" height="234" loading="lazy"><span>레트로 OS</span></button><button type="button" class="tile" data-theme="gameboy" data-name="8비트 게임기" aria-pressed="false"><img src="assets/shots/ko/gameboy-thumb.jpg" alt="" width="360" height="234" loading="lazy"><span>8비트 게임기</span></button><button type="button" class="tile" data-theme="pixel" data-name="픽셀 월드" aria-pressed="false"><img src="assets/shots/ko/pixel-thumb.jpg" alt="" width="360" height="234" loading="lazy"><span>픽셀 월드</span></button></div></section>
+<section id="features"><h2 class="serif sect">evenDAY로 할 수 있는 것</h2><div class="features"><div class="card"><h3>한 줄로 넣는 일정</h3><p>“내일 3시 치과”, “격주 월요일 회의”처럼 문장으로 쓰면 날짜와 시간, 반복을 알아서 읽어요.</p></div><div class="card"><h3>통째로 바뀌는 테마</h3><p>다이어리, 종이 신문, 밤하늘, 레트로 OS, 8비트 게임기, 픽셀 월드. 색만이 아니라 숫자와 글자, 테두리까지 바뀌어요.</p></div><div class="card"><h3>글꼴</h3><p>프리텐다드부터 손글씨, 명조, 도트 글꼴까지. 고르는 대로 달력 전체가 바뀌어요.</p></div><div class="card"><h3>일정 모양</h3><p>형광펜, 테두리, 빗금, 책갈피, 테이프… 일정마다 다른 모양을 고르고, 오늘 표시와 강조색도 정해요.</p></div><div class="card"><h3>스티커</h3><p>날짜에 손그림 스티커와 글자 도장을 붙여요. 휴무, 월급, 생일을 한눈에.</p></div><div class="card"><h3>위젯 8가지</h3><p>달력·목록·D-day·할 일 위젯이 앱에서 고른 테마와 글꼴, 일정 모양을 그대로 따라가요.</p></div><div class="card"><h3>할 일과 기념일</h3><p>미리 알림의 할 일을 달력에서 바로 끝내요. 생일과 기념일은 해마다, 음력으로도 돌아와요.</p></div><div class="card"><h3>날씨</h3><p>날짜 옆에 그날 날씨가 작게 보이고, 누르면 시간별 날씨와 10일 예보가 나와요.</p></div><div class="card"><h3>공휴일과 음력</h3><p>나라별 공휴일을 빨간 날로 보여 주고, 음력 날짜는 켜고 끌 수 있어요.</p></div><div class="card"><h3>빠른 입력 템플릿</h3><p>자주 쓰는 일정을 칩으로 두고 한 번에 넣어요. 템플릿마다 들어갈 캘린더도 정해요.</p></div><div class="card"><h3>찾기</h3><p>일정과 할 일을 함께 찾아요. 초성만 써도 돼요(ㅊㄱ → 치과).</p></div><div class="card"><h3>동기화와 백업</h3><p>꾸민 설정을 iCloud로 iPhone·iPad·Mac에 맞추고, 파일로 백업하고 되살려요.</p></div></div></section>
 <section class="band"><div><h2 class="serif">쓰던 캘린더 그대로</h2><p>iCloud, Google, Outlook 캘린더와 미리 알림을 함께 보여 줘요. 개인정보를 모으지 않아요.</p></div><span class="btn yellow soon">곧 App Store에 나와요</span></section>
 </main>
 <footer class="bottom"><span>© 2026 Namkwon Cho</span><div><a href="support.html">도움말</a><a href="privacy-policy.html">개인정보 처리방침</a><a href="mailto:Namkwon.App@gmail.com">Namkwon.App@gmail.com</a></div></footer>
 </div>
-<script>window.SITE = {"month": "12월", "weekdays": ["일", "월", "화", "수", "목", "금", "토"], "trip": "평창 여행", "events": {"8": "운동", "15": "Team sync", "18": "치과", "25": "성탄절", "28": "아빠 생신"}, "themes": {"paper": "기본", "diary": "다이어리", "news": "종이 신문", "night": "밤하늘", "retro": "레트로 OS", "gameboy": "8비트 게임기", "pixel": "픽셀 월드"}};</script>
 <script src="assets/site.js"></script>
 </body>
 </html>
