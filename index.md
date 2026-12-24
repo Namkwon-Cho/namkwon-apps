@@ -1,6 +1,6 @@
 # Namkwon Apps
 
-개인이 만드는 iPhone·iPad 앱의 지원 페이지입니다.
+개인이 만드는 iPhone·iPad·Mac 앱의 지원 페이지입니다.
 
 ## 앱
 
