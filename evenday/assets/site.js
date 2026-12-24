@@ -38,9 +38,12 @@
       if (out) s.style.opacity = '.55';
       if (today) { s.style.background = t.today; s.style.borderRadius = t.radius; }
       numBox.appendChild(s); cell.appendChild(numBox);
-      var label = trip ? (num === 19 ? S.trip : '\u00A0') : (out ? '' : (S.events[num] || ''));
+      // 여러 날 일정(19~21일)은 앱처럼 한 띠로 잇습니다. 주가 바뀌면 새 줄의 띠가 두 칸을 통째로 덮고 제목을 다시 씁니다.
+      var label = trip ? (num === 21 ? '\u00A0' : S.trip) : (out ? '' : (S.events[num] || ''));
       var ev = el('div', 'ev', label); ev.style.fontSize = t.ev + 'px';
-      if (trip) { ev.style.background = t.hi; ev.style.color = t.hiInk; }
+      if (trip && num !== 21) { ev.style.background = t.hi; ev.style.color = t.hiInk; }
+      if (num === 19 && !out) { ev.classList.add('span-end'); }
+      if (num === 20 && !out) { ev.classList.add('span-two'); }
       cell.appendChild(ev); grid.appendChild(cell);
     }
     cal.appendChild(grid);
